@@ -1,0 +1,47 @@
+/* 平成あの頃カメラの公開ページ。アプリの題名の帯と同じ青と、録画の赤。 */
+:root {
+  --bar-top: #3a6fc4;
+  --bar-bottom: #163a7a;
+  --paper: #eef4ff;
+  --ink: #1a2a4d;
+  --muted: #55688c;
+  --line: #c9d6ee;
+  --rec: #e3453a;
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Maru Gothic ProN", "Hiragino Sans", "Noto Sans JP", sans-serif;
+  line-height: 1.8;
+}
+
+header {
+  background: linear-gradient(var(--bar-top), var(--bar-bottom));
+  color: #fff;
+  padding: 28px 20px 24px;
+  text-shadow: 0 1px 1px rgba(0, 0, 0, .35);
+}
+header > * { max-width: 720px; margin-left: auto; margin-right: auto; }
+.app-name { margin-top: 0; margin-bottom: 12px; font-weight: 700; letter-spacing: .04em; }
+.app-name a { color: #fff; text-decoration: none; }
+.app-name img { width: 44px; height: 44px; border-radius: 10px; vertical-align: middle; margin-right: 10px; }
+h1 { font-size: 28px; line-height: 1.35; margin-top: 0; margin-bottom: 0; }
+
+main { max-width: 720px; margin: 0 auto; padding: 8px 20px 48px; }
+a { color: var(--bar-bottom); text-underline-offset: 3px; }
+h2 { font-size: 20px; margin: 32px 0 8px; }
+h3 { font-size: 16px; margin: 20px 0 4px; }
+section { border-bottom: 1px solid var(--line); padding-bottom: 8px; }
+.lead { font-weight: 700; }
+.rec { color: var(--rec); font-weight: 700; }
+
+dl { display: grid; grid-template-columns: max-content 1fr; gap: 4px 16px; }
+dt { color: var(--muted); }
+dd { margin: 0; }
+
+footer { max-width: 720px; margin: 0 auto; padding: 0 20px 40px; color: var(--muted); font-size: 13px; }
