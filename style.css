@@ -139,14 +139,16 @@ main {
   line-height: 1.5;
 }
 
-.x-footer__links a {
-  color: var(--color-neutral-solid-gray-800);
-}
-
 /* 768px 未満は 1 列。12 列のままだと溝の合計が画面幅を超える */
 @media (max-width: 47.99rem) {
   .x-grid {
     grid-template-columns: minmax(0, 1fr);
     gap: 1rem;
   }
+}
+
+/* 冒頭の見出しは <wbr> の位置だけで折り返し、言葉の途中で切らない */
+.x-hero__title {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
 }
