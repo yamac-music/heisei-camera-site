@@ -6,31 +6,60 @@
     <title>平成あの頃カメラ</title>
     <meta name="description" content="平成のケータイやゲーム機の画質でしか撮れない iPhone のカメラアプリ。" />
     <link rel="icon" href="icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="dads/dads-tokens.css" />
+    <link rel="stylesheet" href="dads/dads-global.css" />
+    <link rel="stylesheet" href="dads/heading.css" />
+    <link rel="stylesheet" href="dads/list.css" />
+    <link rel="stylesheet" href="dads/page.css" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <header>
-      <p class="app-name"><img src="icon.png" alt="" />平成あの頃カメラ</p>
-      <h1>平成のケータイとゲーム機の画質で撮る</h1>
+    <header class="x-header">
+      <div class="x-container x-header__inner">
+        <a class="x-header__name" href="./"><img class="x-header__icon" src="icon.png" alt="" />平成あの頃カメラ</a>
+        <nav aria-label="ページ">
+          <ul class="x-header__nav">
+          <li><a href="support.html">サポート</a></li>
+          <li><a href="privacy.html">プライバシーポリシー</a></li>
+          </ul>
+        </nav>
+      </div>
     </header>
     <main>
-      <section>
-        <p>平成あの頃カメラは、昔のケータイやゲーム機の画質でしか撮れない iPhone のカメラアプリです。画面の中の本体のボタンで、写真とムービーを撮ります。</p>
-        <ul>
-          <li>機種ごとに、画面の大きさ・色の数・コマ数・撮れる長さ・音の粗さが変わります</li>
-          <li>本体を 3D で表示し、その液晶に撮っている映像が映ります</li>
-          <li>撮った写真とムービーは、アプリの中のライブラリにたまります。写真アプリへの保存や共有もできます</li>
-        </ul>
-        <dl>
-          <dt>動作環境</dt><dd>iOS 18 以降の iPhone</dd>
-          <dt>料金</dt><dd>無料（広告あり）。一部の機種は、広告を見ると 24 時間、App 内課金でずっと使えます</dd>
-        </dl>
-        <p>本アプリは、実在のメーカーや製品とは関係ありません。</p>
-        <p><a href="support.html">サポート</a> ・ <a href="privacy.html">プライバシーポリシー</a></p>
+      <section class="x-section" data-bg="key">
+        <div class="x-container x-hero">
+          <img class="x-hero__icon" src="icon.png" alt="" />
+          <div class="x-stack" data-gap="16">
+            <h1 class="x-hero__title">平成のケータイと<wbr />ゲーム機の画質で撮る</h1>
+            <p class="x-hero__lead x-prose">平成あの頃カメラは、昔のケータイやゲーム機の画質でしか撮れない iPhone のカメラアプリです。画面の中の本体のボタンで、写真とムービーを撮ります。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="x-section">
+        <div class="x-container x-stack" data-gap="40">
+          <ul class="x-features x-grid">
+            <li class="x-panel x-col-4">機種ごとに、画面の大きさ・色の数・コマ数・撮れる長さ・音の粗さが変わります</li>
+            <li class="x-panel x-col-4">本体を 3D で表示し、その液晶に撮っている映像が映ります</li>
+            <li class="x-panel x-col-4">撮った写真とムービーは、アプリの中のライブラリにたまります。写真アプリへの保存や共有もできます</li>
+          </ul>
+
+          <dl class="x-facts x-prose">
+            <div><dt>動作環境</dt><dd>iOS 18 以降の iPhone</dd></div>
+            <div><dt>料金</dt><dd>無料（広告あり）。一部の機種は、広告を見ると 24 時間、App 内課金でずっと使えます</dd></div>
+          </dl>
+
+          <p class="x-note">本アプリは、実在のメーカーや製品とは関係ありません。</p>
+        </div>
       </section>
     </main>
-    <footer>
-      <p>© YamaC</p>
+    <footer class="x-footer">
+      <div class="x-container">
+        <p>© YamaC</p>
+      </div>
     </footer>
   </body>
 </html>
