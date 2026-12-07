@@ -152,3 +152,16 @@ main {
   word-break: keep-all;
   overflow-wrap: anywhere;
 }
+
+/* ページの見出しは、スマホでは 32px に下げて「ー」だけが次の行に落ちないようにする */
+@media (max-width: 47.99rem) {
+  .dads-heading[data-size="36"] {
+    font-size: 2rem;
+    line-height: 1.5;
+  }
+}
+
+/* メールアドレスは途中で折り返さない */
+.x-mail a {
+  white-space: nowrap;
+}
