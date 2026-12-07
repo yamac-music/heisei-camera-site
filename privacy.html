@@ -5,88 +5,115 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>プライバシーポリシー | 平成あの頃カメラ</title>
     <link rel="icon" href="icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="dads/dads-tokens.css" />
+    <link rel="stylesheet" href="dads/dads-global.css" />
+    <link rel="stylesheet" href="dads/heading.css" />
+    <link rel="stylesheet" href="dads/list.css" />
+    <link rel="stylesheet" href="dads/page.css" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <header>
-      <p class="app-name"><a href="./"><img src="icon.png" alt="" />平成あの頃カメラ</a></p>
-      <h1>プライバシーポリシー</h1>
+    <header class="x-header">
+      <div class="x-container x-header__inner">
+        <a class="x-header__name" href="./"><img class="x-header__icon" src="icon.png" alt="" />平成あの頃カメラ</a>
+        <nav aria-label="ページ">
+          <ul class="x-header__nav">
+          <li><a href="support.html">サポート</a></li>
+          <li><a href="privacy.html" aria-current="page">プライバシーポリシー</a></li>
+          </ul>
+        </nav>
+      </div>
     </header>
     <main>
-      <section>
-        <p>このページは、iPhone アプリ「平成あの頃カメラ」（以下「本アプリ」）での情報の扱いを説明します。</p>
-        <p class="lead">本アプリは広告を表示するため、Google の広告サービス（AdMob）が端末の情報を集めます。運営者が利用者の情報を集めたり、運営者のサーバーに送ったりすることはありません。撮った写真と動画を運営者が受け取ることもありません。</p>
-      </section>
+      <div class="x-container x-prose x-section x-stack" data-gap="40">
+        <div class="dads-heading" data-size="36" data-rule="4"><h1 class="dads-heading__heading">プライバシーポリシー</h1></div>
 
-      <section>
-        <h2>1. カメラ・マイク・写真ライブラリ</h2>
-        <ul>
-          <li>カメラ: 撮影に使います。映像は端末の中で昔の機械の画質に変え、本アプリの中に保存します。端末の外には送りません。</li>
-          <li>マイク: ムービーの音を録るために使います。音は端末の中で加工し、ムービーと一緒に保存します。端末の外には送りません。</li>
-          <li>写真ライブラリ: 利用者がライブラリで「写真に保存」を押したときだけ、写真やムービーを書き込みます。写真ライブラリの中身を読むことはありません。</li>
-        </ul>
-      </section>
+        <div class="x-stack" data-gap="24">
+          <p>このページは、iPhone アプリ「平成あの頃カメラ」（以下「本アプリ」）での情報の扱いを説明します。</p>
+          <p class="x-summary">本アプリは広告を表示するため、Google の広告サービス（AdMob）が端末の情報を集めます。運営者が利用者の情報を集めたり、運営者のサーバーに送ったりすることはありません。撮った写真と動画を運営者が受け取ることもありません。</p>
+        </div>
 
-      <section>
-        <h2>2. 端末の中に保存する情報</h2>
-        <p>次の情報は、本アプリの機能のために利用者の端末の中だけに保存します。運営者には送りません。</p>
-        <ul>
-          <li>撮った写真とムービー</li>
-          <li>設定（最後に選んだ機種と色、写真とムービーのどちらで撮るか、使い方を見たかどうか）</li>
-          <li>広告を見て機種を使えるようにした期限と、機種を購入したかどうか</li>
-          <li>全画面の広告を出す間隔を決めるための、録画の回数と最後に広告を出した時刻</li>
-        </ul>
-        <p>本アプリを削除すると、これらの情報も端末から消えます。写真アプリに保存したものは残ります。</p>
-      </section>
+        <section class="x-stack" data-gap="16">
+          <div class="dads-heading" data-size="24" data-chip><h2 class="dads-heading__heading">1. カメラ・マイク・写真ライブラリ</h2></div>
+          <ul class="dads-list" data-spacing="4">
+            <li>カメラ: 撮影に使います。映像は端末の中で昔の機械の画質に変え、本アプリの中に保存します。端末の外には送りません。</li>
+            <li>マイク: ムービーの音を録るために使います。音は端末の中で加工し、ムービーと一緒に保存します。端末の外には送りません。</li>
+            <li>写真ライブラリ: 利用者がライブラリで「写真に保存」を押したときだけ、写真やムービーを書き込みます。写真ライブラリの中身を読むことはありません。</li>
+          </ul>
+        </section>
 
-      <section>
-        <h2>3. 広告</h2>
-        <p>本アプリは Google AdMob を使って、バナー広告、動画広告（見ると機種を 24 時間使えるもの）、録画のあとの全画面広告を表示します。AdMob は、広告の配信・効果の測定・不正の防止のために、次の情報を集めます。</p>
-        <ul>
-          <li>端末の広告識別子（IDFA）。利用者がトラッキングを許可した場合だけです</li>
-          <li>IP アドレスから推定したおおよその地域</li>
-          <li>広告の表示やタップの記録、アプリの動作に関する情報</li>
-        </ul>
-        <p>集めた情報の扱いは <a href="https://policies.google.com/technologies/ads?hl=ja">Google のポリシー</a>に従います。</p>
-        <p>トラッキングを許可しなくても広告は表示されますが、利用者の興味に合わせたものにはなりません。許可は iOS の「設定」→「プライバシーとセキュリティ」→「トラッキング」でいつでも変えられます。</p>
-      </section>
+        <section class="x-stack" data-gap="16">
+          <div class="dads-heading" data-size="24" data-chip><h2 class="dads-heading__heading">2. 端末の中に保存する情報</h2></div>
+          <p>次の情報は、本アプリの機能のために利用者の端末の中だけに保存します。運営者には送りません。</p>
+          <ul class="dads-list" data-spacing="4">
+            <li>撮った写真とムービー</li>
+            <li>設定（最後に選んだ機種と色、写真とムービーのどちらで撮るか、使い方を見たかどうか）</li>
+            <li>広告を見て機種を使えるようにした期限と、機種を購入したかどうか</li>
+            <li>全画面の広告を出す間隔を決めるための、録画の回数と最後に広告を出した時刻</li>
+          </ul>
+          <p>本アプリを削除すると、これらの情報も端末から消えます。写真アプリに保存したものは残ります。</p>
+        </section>
 
-      <section>
-        <h2>4. App 内課金</h2>
-        <p>機種の購入は Apple が処理します。運営者は利用者の名前や支払いの情報を受け取りません。購入したかどうかは、端末の中と Apple の購入の記録だけで確かめます。</p>
-      </section>
+        <section class="x-stack" data-gap="16">
+          <div class="dads-heading" data-size="24" data-chip><h2 class="dads-heading__heading">3. 広告</h2></div>
+          <p>本アプリは Google AdMob を使って、バナー広告、動画広告（見ると機種を 24 時間使えるもの）、録画のあとの全画面広告を表示します。AdMob は、広告の配信・効果の測定・不正の防止のために、次の情報を集めます。</p>
+          <ul class="dads-list" data-spacing="4">
+            <li>端末の広告識別子（IDFA）。利用者がトラッキングを許可した場合だけです</li>
+            <li>IP アドレスから推定したおおよその地域</li>
+            <li>広告の表示やタップの記録、アプリの動作に関する情報</li>
+          </ul>
+          <p>集めた情報の扱いは <a href="https://policies.google.com/technologies/ads?hl=ja">Google のポリシー</a>に従います。</p>
+          <p>トラッキングを許可しなくても広告は表示されますが、利用者の興味に合わせたものにはなりません。許可は iOS の「設定」→「プライバシーとセキュリティ」→「トラッキング」でいつでも変えられます。</p>
+        </section>
 
-      <section>
-        <h2>5. 共有</h2>
-        <p>共有ボタンを押すと、選んだ写真やムービーを、利用者が選んだアプリ（メッセージ、SNS など）に渡します。渡した後の扱いは、そのアプリの方針に従います。</p>
-      </section>
+        <section class="x-stack" data-gap="16">
+          <div class="dads-heading" data-size="24" data-chip><h2 class="dads-heading__heading">4. App 内課金</h2></div>
+          <p>機種の購入は Apple が処理します。運営者は利用者の名前や支払いの情報を受け取りません。購入したかどうかは、端末の中と Apple の購入の記録だけで確かめます。</p>
+        </section>
 
-      <section>
-        <h2>6. 使っていないもの</h2>
-        <ul>
-          <li>アカウントの登録・ログイン</li>
-          <li>アクセス解析のためのツール</li>
-          <li>位置情報（GPS）・連絡先へのアクセス</li>
-        </ul>
-        <p>なお、利用者が iOS の設定で診断データの共有を許可している場合、クラッシュ時の情報などが Apple から開発者に提供されることがあります。この情報には利用者を特定できる情報は含まれません。</p>
-      </section>
+        <section class="x-stack" data-gap="16">
+          <div class="dads-heading" data-size="24" data-chip><h2 class="dads-heading__heading">5. 共有</h2></div>
+          <p>共有ボタンを押すと、選んだ写真やムービーを、利用者が選んだアプリ（メッセージ、SNS など）に渡します。渡した後の扱いは、そのアプリの方針に従います。</p>
+        </section>
 
-      <section>
-        <h2>7. このポリシーの変更</h2>
-        <p>機能の追加などでこのポリシーを変えるときは、このページを更新します。情報を集める機能を加える場合は、事前にアプリの中でもお知らせします。</p>
-      </section>
+        <section class="x-stack" data-gap="16">
+          <div class="dads-heading" data-size="24" data-chip><h2 class="dads-heading__heading">6. 使っていないもの</h2></div>
+          <ul class="dads-list" data-spacing="4">
+            <li>アカウントの登録・ログイン</li>
+            <li>アクセス解析のためのツール</li>
+            <li>位置情報（GPS）・連絡先へのアクセス</li>
+          </ul>
+          <p>なお、利用者が iOS の設定で診断データの共有を許可している場合、クラッシュ時の情報などが Apple から開発者に提供されることがあります。この情報には利用者を特定できる情報は含まれません。</p>
+        </section>
 
-      <section>
-        <h2>8. お問い合わせ</h2>
-        <p>このポリシーについてのお問い合わせは、<a href="support.html">サポートページ</a>の連絡先までお願いします。</p>
-        <dl>
-          <dt>運営者</dt><dd>YamaC</dd>
-          <dt>制定日</dt><dd>2026年（公開する日）</dd>
-        </dl>
-      </section>
+        <section class="x-stack" data-gap="16">
+          <div class="dads-heading" data-size="24" data-chip><h2 class="dads-heading__heading">7. このポリシーの変更</h2></div>
+          <p>機能の追加などでこのポリシーを変えるときは、このページを更新します。情報を集める機能を加える場合は、事前にアプリの中でもお知らせします。</p>
+        </section>
+
+        <section class="x-stack" data-gap="16">
+          <div class="dads-heading" data-size="24" data-chip><h2 class="dads-heading__heading">8. お問い合わせ</h2></div>
+          <p>このポリシーについてのお問い合わせは、<a href="support.html">サポートページ</a>の連絡先までお願いします。</p>
+          <dl class="x-facts">
+            <div><dt>運営者</dt><dd>YamaC</dd></div>
+            <div><dt>制定日</dt><dd>2026年（公開する日）</dd></div>
+          </dl>
+        </section>
+
+      </div>
     </main>
-    <footer>
-      <p>© YamaC</p>
+    <footer class="x-footer">
+      <div class="x-container">
+        <ul class="x-footer__links">
+          <li><a href="./">平成あの頃カメラ</a></li>
+          <li><a href="support.html">サポート</a></li>
+          <li><a href="privacy.html" aria-current="page">プライバシーポリシー</a></li>
+        </ul>
+        <p>© YamaC</p>
+      </div>
     </footer>
   </body>
 </html>

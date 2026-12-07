@@ -5,36 +5,75 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>サポート | 平成あの頃カメラ</title>
     <link rel="icon" href="icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="dads/dads-tokens.css" />
+    <link rel="stylesheet" href="dads/dads-global.css" />
+    <link rel="stylesheet" href="dads/heading.css" />
+    <link rel="stylesheet" href="dads/list.css" />
+    <link rel="stylesheet" href="dads/page.css" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <header>
-      <p class="app-name"><a href="./"><img src="icon.png" alt="" />平成あの頃カメラ</a></p>
-      <h1>サポート</h1>
+    <header class="x-header">
+      <div class="x-container x-header__inner">
+        <a class="x-header__name" href="./"><img class="x-header__icon" src="icon.png" alt="" />平成あの頃カメラ</a>
+        <nav aria-label="ページ">
+          <ul class="x-header__nav">
+          <li><a href="support.html" aria-current="page">サポート</a></li>
+          <li><a href="privacy.html">プライバシーポリシー</a></li>
+          </ul>
+        </nav>
+      </div>
     </header>
     <main>
-      <section>
-        <h2>よくある質問</h2>
-        <h3>液晶に映像が映りません</h3>
-        <p>液晶に「カメラを許可してください」と出るときは、カメラの使用が許可されていません。iPhone の 設定 → 平成あの頃カメラ で「カメラ」をオンにしてください。ムービーに音を入れるには「マイク」もオンにします。</p>
-        <h3>画質を高くして撮れませんか？</h3>
-        <p>できません。昔の機械の画質でしか撮れないことが、このアプリの決まりです。撮ったあとに高画質に戻すこともできません。</p>
-        <h3>鍵の付いた機種を使うには？</h3>
-        <p>機種を選ぶ画面で、動画の広告を最後まで見ると 24 時間使えます。App 内課金で購入すると、ずっと使えます。</p>
-        <h3>機種変更をしたら、購入した機種が使えません</h3>
-        <p>撮影画面の 設定 → 購入を復元 を押してください。購入に使ったのと同じ Apple アカウントでサインインしている必要があります。</p>
-        <h3>撮った写真やムービーはどこにありますか？</h3>
-        <p>撮影画面の「ライブラリ」にたまります。写真アプリには自動では入りません。ライブラリで選んで「写真に保存」を押してください。アプリを削除すると、写真アプリに保存していないものは消えます。</p>
-      </section>
-      <section>
-        <h2>お問い合わせ</h2>
-        <p>不具合の報告やご意見は、次の連絡先までお送りください。</p>
-        <p>メール: yamac.music@gmail.com</p>
-        <p>不具合のときは、iPhone の機種・iOS のバージョン・どの機種の画面で何が起きたかを書いていただけると助かります。</p>
-      </section>
+      <div class="x-container x-prose x-section x-stack" data-gap="64">
+        <div class="dads-heading" data-size="36" data-rule="4"><h1 class="dads-heading__heading">サポート</h1></div>
+
+        <section class="x-stack" data-gap="24">
+          <div class="dads-heading" data-size="28" data-chip><h2 class="dads-heading__heading">よくある質問</h2></div>
+          <div class="x-faq">
+            <div>
+              <h3>液晶に映像が映りません</h3>
+              <p>液晶に「カメラを許可してください」と出るときは、カメラの使用が許可されていません。iPhone の 設定 → 平成あの頃カメラ で「カメラ」をオンにしてください。ムービーに音を入れるには「マイク」もオンにします。</p>
+            </div>
+            <div>
+              <h3>画質を高くして撮れませんか？</h3>
+              <p>できません。昔の機械の画質でしか撮れないことが、このアプリの決まりです。撮ったあとに高画質に戻すこともできません。</p>
+            </div>
+            <div>
+              <h3>鍵の付いた機種を使うには？</h3>
+              <p>機種を選ぶ画面で、動画の広告を最後まで見ると 24 時間使えます。App 内課金で購入すると、ずっと使えます。</p>
+            </div>
+            <div>
+              <h3>機種変更をしたら、購入した機種が使えません</h3>
+              <p>撮影画面の 設定 → 購入を復元 を押してください。購入に使ったのと同じ Apple アカウントでサインインしている必要があります。</p>
+            </div>
+            <div>
+              <h3>撮った写真やムービーはどこにありますか？</h3>
+              <p>撮影画面の「ライブラリ」にたまります。写真アプリには自動では入りません。ライブラリで選んで「写真に保存」を押してください。アプリを削除すると、写真アプリに保存していないものは消えます。</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="x-stack" data-gap="24">
+          <div class="dads-heading" data-size="28" data-chip><h2 class="dads-heading__heading">お問い合わせ</h2></div>
+          <p>不具合の報告やご意見は、次の連絡先までお送りください。</p>
+          <p class="x-mail">メール: <a href="mailto:yamac.music@gmail.com">yamac.music@gmail.com</a></p>
+          <p>不具合のときは、iPhone の機種・iOS のバージョン・どの機種の画面で何が起きたかを書いていただけると助かります。</p>
+        </section>
+      </div>
     </main>
-    <footer>
-      <p><a href="privacy.html">プライバシーポリシー</a> ・ © YamaC</p>
+    <footer class="x-footer">
+      <div class="x-container">
+        <ul class="x-footer__links">
+          <li><a href="./">平成あの頃カメラ</a></li>
+          <li><a href="support.html" aria-current="page">サポート</a></li>
+          <li><a href="privacy.html">プライバシーポリシー</a></li>
+        </ul>
+        <p>© YamaC</p>
+      </div>
     </footer>
   </body>
 </html>
